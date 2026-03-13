@@ -7,38 +7,52 @@ btnAdicionar.addEventListener("click", () => {
 
     let texto = inputTarefa.value;
 
-    // verifica se não esta vazio
-    if(texto == ""){
+    if (texto == "") {
 
         mensagem.innerText = "Tarefa vazia!";
-        mensagem.className = "text-danger";
+        mensagem.className = "text-danger fw-bold";
 
-    }else{
- 
+    } else {
+
         let novoItem = document.createElement("li");
-        novoItem.innerText = texto + " ";
 
-        
+        // checkbox
+        let check = document.createElement("input");
+        check.type = "checkbox";
+
+        // botão remover
         let btnRemover = document.createElement("button");
         btnRemover.innerText = "Remover";
-        btnRemover.className = "btn btn-danger btn-sm ms-2";
+        btnRemover.className = "btn btn-danger btn-sm";
 
-       
+        // texto da tarefa
+        novoItem.innerText = texto + " ";
+
+        // remover tarefa
         btnRemover.addEventListener("click", () => {
             novoItem.remove();
         });
 
-       
+        // marcar como concluída
+        check.addEventListener("change", () => {
+
+            if (check.checked) {
+                novoItem.style.textDecoration = "line-through";
+            } else {
+                novoItem.style.textDecoration = "none";
+            }
+
+        });
+
+        novoItem.appendChild(check);
         novoItem.appendChild(btnRemover);
 
-       
         lista.appendChild(novoItem);
 
         inputTarefa.value = "";
 
-        
         mensagem.innerText = "Tarefa adicionada com sucesso!";
-        mensagem.className = "text-success";
+        mensagem.className = "text-success fw-bold";
 
     }
 

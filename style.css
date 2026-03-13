@@ -1,5 +1,5 @@
 body{
-    background-color: #f7eeee;
+    background-color: #f4f4f4;
 }
 
 ul{
@@ -10,16 +10,16 @@ ul{
 li{
     list-style: none;
     background-color: white;
-    border: 1px solid #ffffff;
+    border: 1px solid #ccc;
     padding: 10px;
     margin-bottom: 10px;
     border-radius: 5px;
 
     display: flex;
-    justify-content: space-between;
     align-items: center;
+    gap: 10px;
 }
 
 button{
-    margin-left: 10px;
+    margin-left: auto;
 }
