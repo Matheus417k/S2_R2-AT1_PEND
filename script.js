@@ -1,8 +1,9 @@
-let texto = document.getElementById("texto");
-let btnAlterar = document.querySelector("#btnAlterar");
+let item = document.getElementById("item");
+let btnAdicionar = document.querySelector("#btnAdicionar");
+let lista = document.getElementById("lista");
 
-btnAlterar.addEventListener("click", () => {
-texto.innerText = "Texto alterado com sucesso!🥤";
+btnAdicionar.addEventListener("click", () => {
+
+    lista.innerHTML = lista.innerHTML + "<li>" + item.value + "</li>";
 
 });
-
