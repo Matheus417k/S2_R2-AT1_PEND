@@ -1,10 +1,7 @@
-let nomeUsuario = document.getElementById("nomeUsuario");
-let btnMensagem = document.querySelector("#btnMensagem");
-let mensagem = document.getElementById("mensagem");
+let texto = document.getElementById("texto");
+let btnAlterar = document.querySelector("#btnAlterar");
 
-btnMensagem.addEventListener("click", () => {
-
-    mensagem.innerText = "Olá " + nomeUsuario.value + ", seja bem-vindo!";
-    mensagem.className = "text-success fw-bold";
+btnAlterar.addEventListener("click", () => {
+texto.innerText = "Texto alterado com sucesso!🥤";
 
 });
