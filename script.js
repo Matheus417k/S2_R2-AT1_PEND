@@ -7,31 +7,39 @@ btnAdicionar.addEventListener("click", () => {
 
     let texto = inputTarefa.value;
 
-    // verificar se está vazio
+    // verifica se não esta vazio
     if(texto == ""){
 
         mensagem.innerText = "Tarefa vazia!";
         mensagem.className = "text-danger";
 
     }else{
-
-        
+ 
         let novoItem = document.createElement("li");
+        novoItem.innerText = texto + " ";
 
         
-        novoItem.innerText = texto;
-
-        // adicionar na lista
-        lista.appendChild(novoItem);
-
-        
-        inputTarefa.value = "";
+        let btnRemover = document.createElement("button");
+        btnRemover.innerText = "Remover";
+        btnRemover.className = "btn btn-danger btn-sm ms-2";
 
        
+        btnRemover.addEventListener("click", () => {
+            novoItem.remove();
+        });
+
+       
+        novoItem.appendChild(btnRemover);
+
+       
+        lista.appendChild(novoItem);
+
+        inputTarefa.value = "";
+
+        
         mensagem.innerText = "Tarefa adicionada com sucesso!";
         mensagem.className = "text-success";
 
     }
 
 });
-

@@ -1,0 +1,25 @@
+body{
+    background-color: #f7eeee;
+}
+
+ul{
+    margin-top: 20px;
+    padding: 0;
+}
+
+li{
+    list-style: none;
+    background-color: white;
+    border: 1px solid #ffffff;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+button{
+    margin-left: 10px;
+}
